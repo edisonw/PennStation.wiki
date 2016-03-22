@@ -1,5 +1,3 @@
-# Simple Usage
-
 From RxJava: One of the most common operations when dealing with asynchronous tasks on Android is to observe the task's
 result or outcome on the main UI thread. Using vanilla Android, this would
 typically be accomplished with an `AsyncTask`.
