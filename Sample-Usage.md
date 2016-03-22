@@ -18,24 +18,25 @@ You will first create an "Action" class that takes in what input variables and o
 })
 @RequestFactory
 @RequestFactoryWithVariables
-public class SimpleAction implements Action {
+public class LikePostAction implements Action {
 
     @Override
     public ActionResult processRequest(EventServiceImpl service, ActionRequest actionRequest, Bundle bundle) {
-        //Do the long running task here.
-        return new SimpleActionEvent();
+        //Send the like action to your server here.
+        return new LikePostActionEvent();
     }
 }
 ```
 
-* @EventProducer will generate SimpleActionEvent, the resulting event class.
-* @RequestFactory will generate PsSimpleAction, the request identifier class.
-* @RequestFactoryWithVariables will generate SimpleActionHelper, the request helper class.
+* Implement processRequest() as needed, EventServiceImpl gives you access to the Service/Context object.
+* @EventProducer will generate LikePostActionEvent, the resulting event class.
+* @RequestFactory will generate PsLikePostActionAction, the request identifier class.
+* @RequestFactoryWithVariables will generate LikePostActionHelper, the request helper class.
 
 ## Calling the action
 
 ```java
-   PennStation.requestAction(PsSimpleAction.helper());
+   PennStation.requestAction(PsLikePostActionAction.helper());
 ```
 
 This is all you need from the caller's perspective, notice how no hard reference is passed in.
@@ -44,14 +45,14 @@ This is all you need from the caller's perspective, notice how no hard reference
 
 ```java
 @EventListener(producers = {
-        SimpleAction.class
+        LikePostAction.class
 })
 public class SampleActivity extends Activity {
 
     private final SampleActivityEventListener mListener = new SampleActivityEventListener() {
 
         @Override
-        public void onEventMainThread(SimpleActionEvent event) {
+        public void onEventMainThread(LikePostActionEvent event) {
             //Task has completed.
         }
     };
