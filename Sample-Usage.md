@@ -4,9 +4,9 @@ From RxJava: One of the most common operations when dealing with asynchronous ta
 result or outcome on the main UI thread. Using vanilla Android, this would
 typically be accomplished with an `AsyncTask`.
 
-Using RxJava You would use an Observable.
+Using RxJava You would use an Observable, the problem people often run into is that it couples the caller and the receiver.
 
-Using EventService, this is a two step process that decouples the jobs:
+Using EventService, you can have a fully decoupled MVC model:
 
 ## Declare the task
 
