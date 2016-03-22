@@ -1,0 +1,76 @@
+# Simple Usage
+
+From RxJava: One of the most common operations when dealing with asynchronous tasks on Android is to observe the task's
+result or outcome on the main UI thread. Using vanilla Android, this would
+typically be accomplished with an `AsyncTask`.
+
+Using RxJava You would use an Observable.
+
+Using EventService, this is a two step process that decouples the jobs:
+
+## Declare the task
+
+You will first create an "Action" class that takes in what input variables and output events it emits.
+
+```java
+@EventProducer(generated = {
+        @ResultClassWithVariables
+})
+@RequestFactory
+@RequestFactoryWithVariables
+public class SimpleAction implements Action {
+
+    @Override
+    public ActionResult processRequest(EventServiceImpl service, ActionRequest actionRequest, Bundle bundle) {
+        //Do the long running task here.
+        return new SimpleActionEvent();
+    }
+}
+```
+
+* @EventProducer will generate SimpleActionEvent, the resulting event class.
+* @RequestFactory will generate PsSimpleAction, the request identifier class.
+* @RequestFactoryWithVariables will generate SimpleActionHelper, the request helper class.
+
+## Calling the action
+
+```java
+   PennStation.requestAction(PsSimpleAction.helper());
+```
+
+This is all you need from the caller's perspective, notice how no hard reference is passed in.
+
+## Listening on the events
+
+```java
+@EventListener(producers = {
+        SimpleAction.class
+})
+public class SampleActivity extends Activity {
+
+    private SampleActivityEventListener mListener = new SampleActivityEventListener() {
+
+        @Override
+        public void onEventMainThread(SimpleActionEvent event) {
+            //Task has completed.
+        }
+    };
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        PennStation.registerListener(mListener);
+    }
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        PennStation.unRegisterListener(mListener);
+    }
+```
+
+For each listener that cares about the task result, add the action to @EventListener.
+
+This will add the required event methods to the generated ClassEventListener class. 
+
+All the events emitted will be passed back on the main thread by default. 
