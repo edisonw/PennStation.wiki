@@ -48,7 +48,7 @@ This is all you need from the caller's perspective, notice how no hard reference
 })
 public class SampleActivity extends Activity {
 
-    private SampleActivityEventListener mListener = new SampleActivityEventListener() {
+    private final SampleActivityEventListener mListener = new SampleActivityEventListener() {
 
         @Override
         public void onEventMainThread(SimpleActionEvent event) {
