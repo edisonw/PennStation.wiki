@@ -6,7 +6,7 @@ Using RxJava You would use an Observable, the problem people often run into is t
 
 Using EventService, you can have a fully decoupled MVC model:
 
-## Declare the task
+## Declare the Action (task)
 
 You will first create an "Action" class that takes in what input variables and output events it emits.
 
