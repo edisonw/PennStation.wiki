@@ -34,7 +34,7 @@ public class LikePostAction implements Action {
 ## Calling the action
 
 ```java
-   PennStation.requestAction(PsLikePostActionAction.helper());
+   PennStation.requestAction(PsLikePostAction.helper());
 ```
 
 This is all you need from the caller's perspective, notice how no hard reference is passed in.
