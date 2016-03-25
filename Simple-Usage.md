@@ -12,10 +12,10 @@ You will first create an "Action" class that takes in what input variables and o
 
 ```java
 @EventProducer(generated = {
-        @ResultClassWithVariables
+        @EventClass
 })
-@RequestFactory
-@RequestFactoryWithVariables
+@RequestAction
+@RequestActionHelper
 public class LikePostAction implements Action {
 
     @Override
@@ -27,9 +27,9 @@ public class LikePostAction implements Action {
 ```
 
 * Implement processRequest() as needed, EventServiceImpl gives you access to the Service/Context object.
-* @EventProducer will generate LikePostActionEvent, the resulting event class.
-* @RequestFactory will generate PsLikePostActionAction, the request identifier class.
-* @RequestFactoryWithVariables will generate LikePostActionHelper, the request helper class.
+* @EventClass will generate LikePostActionEvent, the resulting event class.
+* @RequestAction will generate PsLikePostActionAction, the request identifier class.
+* @RequestActionHelper will generate LikePostActionHelper, the request helper class.
 
 ## Calling the action
 
