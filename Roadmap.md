@@ -13,21 +13,29 @@ Initial release.
 
 # 1.1 Beta (Released)
 
+Reflection on usages: 
+
 * Support parameterized class fields. 
 * Method renames and annotation renames.
 
 # 1.2 Beta
 
-* Support lambdas.
+Feature release: 
+
+* Support request canceling. 
 * Support result caching. 
 * Support request prioritization.
-* Support request canceling. 
 
 # 1.3 Beta
 
-* Support results in handlers.
+Usage release: 
+
+* Support lambdas.
+* Support ktolin.
 
 # 1.4 Beta
+
+That one right before you are ready for the world:
 
 * Reach full test coverage. 
 
