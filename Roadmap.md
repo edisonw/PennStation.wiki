@@ -22,6 +22,8 @@ Reflection on usages:
 
 Feature release: 
 
+* Support request dependencies.
+* Support request chaining.
 * Support request canceling. 
 * Support result caching. 
 * Support request prioritization.
