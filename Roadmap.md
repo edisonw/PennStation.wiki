@@ -20,14 +20,14 @@ Reflection on usages:
 
 # 1.2 Beta
 
-Feature release: 
+Feature release: Simplify.
 
 * Support request dependencies.
 * Support request chaining.
 
 # 1.3 Beta
 
-Feature release:
+Feature release: Pressure Management. 
 
 * Support request canceling. 
 * Support result caching. 
@@ -35,7 +35,7 @@ Feature release:
 
 # 1.4 Beta
 
-Usage release: 
+Feature release: Sugars.
 
 * Support lambdas.
 * Support ktolin.
