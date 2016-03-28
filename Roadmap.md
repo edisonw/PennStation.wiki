@@ -46,6 +46,8 @@ That one right before you are ready for the world:
 
 * Reach full test coverage. 
 
-# 1.6 RC
+# 1.9 RC
 
 * API stable release.
+
+# 2.0
