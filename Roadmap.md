@@ -24,23 +24,28 @@ Feature release:
 
 * Support request dependencies.
 * Support request chaining.
+
+# 1.3 Beta
+
+Feature release:
+
 * Support request canceling. 
 * Support result caching. 
 * Support request prioritization.
 
-# 1.3 Beta
+# 1.4 Beta
 
 Usage release: 
 
 * Support lambdas.
 * Support ktolin.
 
-# 1.4 Beta
+# 1.5 Beta
 
 That one right before you are ready for the world:
 
 * Reach full test coverage. 
 
-# 1.5 RC
+# 1.6 RC
 
 * API stable release.
