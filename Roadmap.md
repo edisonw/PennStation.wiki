@@ -11,43 +11,43 @@ Initial release.
 * Annotation support for request creations.
 * Annotation support for event creations.
 
-# 1.1 Beta (Released)
+# 1.1 (Released)
 
 Reflection on usages: 
 
 * Support parameterized class fields. 
 * Method renames and annotation renames.
 
-# 1.2 Beta
+# 1.2 (in Beta)
 
 Feature release: Simplify.
 
 * Support request dependencies.
 * Support request chaining.
+* Support request canceling. 
+* Support request prioritization.
 
-# 1.3 Beta
+# 1.3
 
 Feature release: Pressure Management. 
 
-* Support request canceling. 
 * Support result caching. 
-* Support request prioritization.
 
-# 1.4 Beta
+# 1.4
 
 Feature release: Sugars.
 
 * Support lambdas.
 * Support ktolin.
 
-# 1.5 Beta
+# 1.5
 
 That one right before you are ready for the world:
 
 * Reach full test coverage. 
 
-# 1.9 RC
+# 1.9 
 
 * API stable release.
 
-# 2.0
+# 2.0 Fully production ready
