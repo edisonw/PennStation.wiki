@@ -20,7 +20,7 @@ Reflection on usages:
 
 # 1.2 (in Beta)
 
-Feature release: Simplify.
+Feature release:
 
 * Support request dependencies.
 * Support request chaining.
@@ -29,8 +29,9 @@ Feature release: Simplify.
 
 # 1.3
 
-Feature release: Pressure Management. 
+Feature release: 
 
+* Support action dependencies.
 * Support result caching. 
 
 # 1.4
