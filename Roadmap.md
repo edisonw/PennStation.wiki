@@ -38,6 +38,7 @@ Feature release:
 
 Feature release: Sugars.
 
+* RxJava Adapter.
 * Support lambdas.
 * Support ktolin.
 
