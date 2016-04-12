@@ -18,7 +18,7 @@ Reflection on usages:
 * Support parameterized class fields. 
 * Method renames and annotation renames.
 
-# 1.2 (in Beta)
+# 1.2 (Released)
 
 Feature release:
 
