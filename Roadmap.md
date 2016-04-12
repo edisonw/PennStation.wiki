@@ -29,17 +29,15 @@ Feature release based on usages:
 
 # 1.3
 
-Feature release: 
-
-* Backwards compatible.
-* Support action dependencies.
-* Support request caching.
-* Support result caching. 
+* Backwards compatible from now until 2.x. 
 
 # 1.4
 
 Feature release: Sugars.
 
+* Support action dependencies.
+* Support request caching.
+* Support result caching. 
 * Backwards compatible.
 * RxJava Adapter.
 * Support lambdas.
