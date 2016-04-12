@@ -50,6 +50,6 @@ That one right before you are ready for the world:
 
 # 1.9 
 
-* API stable release.
+* API stable release. (Backwards compatible)
 
 # 2.0 Fully production ready
