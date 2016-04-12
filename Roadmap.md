@@ -20,7 +20,7 @@ Reflection on usages:
 
 # 1.2 (Released)
 
-Feature release:
+Feature release based on usages:
 
 * Support request dependencies.
 * Support request chaining.
@@ -51,8 +51,4 @@ That one right before you are ready for the world:
 
 * Backwards compatible.
 * Reach full test coverage. 
-
-# 1.9 
-
-* Backwards compatible.
 * Code Audit / Fully production ready.
