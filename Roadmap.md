@@ -23,13 +23,13 @@ Reflection on usages:
 
 Feature release based on usages:
 
+* Backwards compatible from now until 2.x. 
 * Support request dependencies.
 * Support request chaining.
 * Support request prioritization.
 
 # 1.3
 
-* Backwards compatible from now until 2.x. 
 * Support action dependencies.
 * Support request caching.
 * Support result caching. 
