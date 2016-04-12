@@ -17,6 +17,7 @@ Reflection on usages:
 
 * Support parameterized class fields. 
 * Method renames and annotation renames.
+* Support request canceling. (1.1.2)
 
 # 1.2 (Released)
 
@@ -24,7 +25,6 @@ Feature release based on usages:
 
 * Support request dependencies.
 * Support request chaining.
-* Support request canceling. 
 * Support request prioritization.
 
 # 1.3
