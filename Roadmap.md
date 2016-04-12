@@ -17,7 +17,7 @@ Reflection on usages:
 
 * Support parameterized class fields. 
 * Method renames and annotation renames.
-* Support request canceling. (1.1.2, removed from Maven due to a critical bug)
+* Support request canceling.
 
 # 1.2 (Released)
 
