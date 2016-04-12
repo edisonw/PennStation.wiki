@@ -31,13 +31,16 @@ Feature release:
 
 Feature release: 
 
+* Backwards compatible.
 * Support action dependencies.
+* Support request caching.
 * Support result caching. 
 
 # 1.4
 
 Feature release: Sugars.
 
+* Backwards compatible.
 * RxJava Adapter.
 * Support lambdas.
 * Support ktolin.
@@ -46,10 +49,10 @@ Feature release: Sugars.
 
 That one right before you are ready for the world:
 
+* Backwards compatible.
 * Reach full test coverage. 
 
 # 1.9 
 
-* API stable release. (Backwards compatible)
-
-# 2.0 Fully production ready
+* Backwards compatible.
+* Code Audit / Fully production ready.
