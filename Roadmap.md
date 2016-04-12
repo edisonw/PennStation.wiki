@@ -1,6 +1,6 @@
 Feature list is not complete as project is still in RFC stage.
 
-# 1.0 Beta (Released)
+# 1.0 (Released)
 
 Initial release. 
 
