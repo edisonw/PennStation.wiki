@@ -30,6 +30,7 @@ Feature release based on usages:
 # 1.3 (beta / snapshot)
 
 * Not backwards compatible with previous versions. 
+* Much shorter names. 
 * Bug fixes. 
 * Support result caching. 
 
