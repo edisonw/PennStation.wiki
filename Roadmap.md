@@ -27,19 +27,22 @@ Feature release based on usages:
 * Support request chaining.
 * Support request prioritization.
 
-# 1.3 (beta / snapshot)
+# 1.3 (Released)
 
 * Not backwards compatible with previous versions. 
 * Much shorter names. 
 * Bug fixes. 
 * Support result caching. 
 
+# 1.3.1 (snapshot)
+
+* RxJava Observer creations.
+
 # 1.4
 
 Feature release: Sugars.
 
 * Backwards compatible from now until 2.x. 
-* RxJava Adapter.
 * Support lambdas.
 * Support ktolin.
 
