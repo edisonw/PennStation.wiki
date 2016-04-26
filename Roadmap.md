@@ -44,7 +44,6 @@ Feature release based on usages:
 Feature release: Sugars.
 
 * Backwards compatible from now until 2.x. 
-* Support lambdas.
 * Support ktolin.
 
 # 1.5
