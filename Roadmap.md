@@ -36,6 +36,7 @@ Feature release based on usages:
 
 # 1.3.1 (snapshot)
 
+* Bug fixes.
 * RxJava Observer creations.
 
 # 1.4
