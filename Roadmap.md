@@ -31,8 +31,8 @@ Feature release based on usages:
 
 * Not backwards compatible with previous versions. 
 * Much shorter names. 
-* Bug fixes. 
 * Support result caching. 
+* Bug fixes. 
 
 # 1.3.1, 1.3.2, 1.3.3 (Released)
 
