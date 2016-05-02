@@ -34,10 +34,10 @@ Feature release based on usages:
 * Bug fixes. 
 * Support result caching. 
 
-# 1.3.1 (snapshot)
+# 1.3.x (Released)
 
+* RxJava support. 
 * Bug fixes.
-* RxJava Observer creations.
 
 # 1.4
 
