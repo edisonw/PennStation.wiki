@@ -39,10 +39,10 @@ Feature release based on usages:
 * RxJava support. 
 * Bug fixes.
 
+---
+
 # 1.4
 * Feature/API freeze. 
-
----
 
 # 1.5
 
