@@ -34,17 +34,12 @@ Feature release based on usages:
 * Bug fixes. 
 * Support result caching. 
 
-# 1.3.x (Released)
+# 1.3.1, 1.3.2, 1.3.3 (Released)
 
 * RxJava support. 
 * Bug fixes.
 
-# 1.4
-
-Feature release: Sugars.
-
-* Backwards compatible from now until 2.x. 
-* Support ktolin.
+---
 
 # 1.5
 
