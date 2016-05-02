@@ -40,7 +40,7 @@ Feature release based on usages:
 * Bug fixes.
 
 # 1.4
-* Feature freeze. 
+* Feature/API freeze. 
 
 ---
 
