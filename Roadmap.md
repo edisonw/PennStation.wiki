@@ -42,6 +42,8 @@ Feature release based on usages:
 ---
 
 # 1.4
+* Better logging options. 
+* More Rx sugars. 
 * Feature/API freeze. 
 
 # 1.5
