@@ -1,6 +1,6 @@
 Feature list is not complete as project is still in RFC stage.
 
-# 1.0 (Released)
+# 1.0
 
 Initial release. 
 
@@ -11,7 +11,7 @@ Initial release.
 * Annotation support for request creations.
 * Annotation support for event creations.
 
-# 1.1 (Released)
+# 1.1
 
 Reflection on usages: 
 
@@ -27,14 +27,14 @@ Feature release based on usages:
 * Support request chaining.
 * Support request prioritization.
 
-# 1.3 (Released)
+# 1.3
 
 * Not backwards compatible with previous versions. 
 * Much shorter names. 
 * Support result caching. 
 * Bug fixes. 
 
-# 1.3.1, 1.3.2, 1.3.3 (Released)
+# 1.3.1, 1.3.2, 1.3.3 (Current)
 
 * RxJava support. 
 * Bug fixes.
