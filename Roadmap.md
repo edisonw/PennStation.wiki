@@ -19,7 +19,7 @@ Reflection on usages:
 * Method renames and annotation renames.
 * Support request canceling.
 
-# 1.2 (Released)
+# 1.2
 
 Feature release based on usages:
 
