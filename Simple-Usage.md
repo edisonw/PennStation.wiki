@@ -12,10 +12,10 @@ You will first create an "Action" class that takes in what input variables and o
 
 ```java
 @EventProducer(generated = {
-        @EventClass
+        @Event
 })
-@RequestAction
-@RequestActionHelper
+@Action
+@ActionHelper
 public class LikePostAction implements Action {
 
     @Override
