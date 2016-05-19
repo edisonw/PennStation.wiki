@@ -1,4 +1,4 @@
-Before Execution:
+# Before Execution:
 
 1. Request sent to EventService, the service will queue it on the requested Executor. 
 
@@ -7,7 +7,9 @@ Before Execution:
 2. Executor executes this the Request. 
    * During this time, request can no longer be cancelled.
 
-During Execution: 
+# During Execution per ActionRequest
+
+This flow is defined per request.
 
 1. If there are any dependencies, execute the dependencies in order.
       * if any of them emits a fatal failure, call OnCompletion and terminate with null result. 
@@ -19,3 +21,12 @@ During Execution:
 4. If there are any chained requests, execute them in order. 
       * if any of them emits a fatal failure, call OnCompletion and terminate with processed result. 
 5. Result will be delivered by the requesting process.
+
+# FullAction Process Flow
+
+This flow is defined per Action type. 
+
+1. If cache is allowed, return the request from cache. 
+   * A Cache hit is defined by the request argument bundle match perfectly. 
+2. preProcess() happens, it should return null on success, if non-null results returned, it will be treated as an error.
+3. process() happens and the result will be put in cache.
