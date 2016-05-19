@@ -22,11 +22,13 @@ This flow is defined per request.
       * if any of them emits a fatal failure, call OnCompletion and terminate with processed result. 
 5. Result will be delivered by the requesting process.
 
-# Action:
+# During Process
+
+## Action:
 
 1. Call process() and return a result. 
 
-# FullAction:
+## FullAction:
 
 This flow is defined per Action type. 
 
