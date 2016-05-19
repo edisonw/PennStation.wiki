@@ -1,4 +1,4 @@
-# Before Execution:
+# Before Execution
 
 1. Request sent to EventService, the service will queue it on the requested Executor. 
 
@@ -7,7 +7,7 @@
 2. Executor executes this the Request. 
    * During this time, request can no longer be cancelled.
 
-# During Execution:
+# During Execution
 
 This flow is defined per request.
 
@@ -24,11 +24,11 @@ This flow is defined per request.
 
 # During Process
 
-## Action:
+## Action
 
 1. Call process() and return a result. 
 
-## FullAction:
+## FullAction
 
 This flow is defined per Action type. 
 
