@@ -36,3 +36,9 @@ This flow is defined per Action type.
    * A Cache hit is defined by the request argument bundle match perfectly. 
 2. preProcess() happens, it should return null on success, if non-null results returned, it will be treated as an error.
 3. process() happens and the result will be put in cache.
+
+# After Execution
+
+This technically happens "during" execution. 
+
+Events (ActionResult) will be delivered to listeners via EventBus. 
