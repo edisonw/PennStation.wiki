@@ -27,11 +27,12 @@ Feature release based on usages:
 * Support request chaining.
 * Support request prioritization.
 
-# 1.3 (Current: 1.3.3)
+# 1.3 (Current: 1.3.4)
 
 * Not backwards compatible with previous versions. 
 * Much shorter names. 
 * Support result caching. 
+* Support required conditions pre process. 
 * RxJava support. 
 * Bug fixes. 
 
