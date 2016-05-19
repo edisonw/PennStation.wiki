@@ -24,13 +24,13 @@ This flow is defined per request.
 
 # During Process
 
+This flow is defined per Action type. 
+
 ## Action
 
 1. Call process() and return a result. 
 
 ## FullAction
-
-This flow is defined per Action type. 
 
 1. If cache is allowed, return the request from cache. 
    * A Cache hit is defined by the request argument bundle match perfectly. 
