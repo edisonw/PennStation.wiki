@@ -7,7 +7,7 @@
 2. Executor executes this the Request. 
    * During this time, request can no longer be cancelled.
 
-# During Execution per ActionRequest
+# During Execution:
 
 This flow is defined per request.
 
@@ -22,7 +22,11 @@ This flow is defined per request.
       * if any of them emits a fatal failure, call OnCompletion and terminate with processed result. 
 5. Result will be delivered by the requesting process.
 
-# FullAction Process Flow
+# Action:
+
+1. Call process() and return a result. 
+
+# FullAction:
 
 This flow is defined per Action type. 
 
